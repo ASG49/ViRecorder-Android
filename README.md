@@ -27,6 +27,9 @@ Enable "Install from unknown sources" in Android settings before installing.
   and a capacity curve overlaid on the V_B axis using the same 5-95% rescale technique
 
 ## Recent changes
+- **New launcher icon**: blue background with a battery outline, green-up/red-down staircase
+  curve and "V-i" label; shares its look with the BatteryLogger and BatteryCharts apps. The manifest
+  now declares the icon (it was previously missing)
 - **Accurate capacity calculation**: capacity tracking (both on the Main screen and in BMS
   Monitor) now integrates the phone's hardware fuel-gauge coulomb counter
   (`BATTERY_PROPERTY_CHARGE_COUNTER`) instead of `current x dt`, which could be biased by the
@@ -44,7 +47,7 @@ Enable "Install from unknown sources" in Android settings before installing.
   read as a smaller number than x.9)
 
 ## Version
-Current release: v14.1
+Current release: v14.2
 
 ## License
 MIT License
