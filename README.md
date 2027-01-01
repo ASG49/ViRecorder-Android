@@ -27,6 +27,13 @@ Enable "Install from unknown sources" in Android settings before installing.
   and a capacity curve overlaid on the V_B axis using the same 5-95% rescale technique
 
 ## Recent changes
+- **Current and power display**: the current and power readouts show the instantaneous value
+  followed by its 30-second running average, e.g. `i -0.357 (-0.321) A` and
+  `Pwr -1.35 (-1.25) W`. The averages restart at every charge/discharge direction change and
+  appear 30 s after it
+- **Time-to-5% regression (BMS Monitor)**: now works only on the current, continuous SOC
+  cycle. Taps snap to the lower-left corners of the staircase, at least 5 points are required,
+  "Total" is measured from the start of the current cycle, and the remaining time counts down live
 - **Automatic BMS recording**: starting a V-i recording now also starts BMS Monitor recording
   (same BMS chart and `BMS_` file). BMS can still be started on its own with the CALIB button as a
   lower-power option; a BMS session you started yourself is not stopped when V-i recording stops
@@ -52,7 +59,7 @@ Enable "Install from unknown sources" in Android settings before installing.
   read as a smaller number than x.9)
 
 ## Version
-Current release: v14.4
+Current release: v14.8
 
 ## License
 MIT License
