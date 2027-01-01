@@ -27,6 +27,9 @@ Enable "Install from unknown sources" in Android settings before installing.
   and a capacity curve overlaid on the V_B axis using the same 5-95% rescale technique
 
 ## Recent changes
+- **Main chart colors and legend**: one legend entry per curve (no more duplicates running off
+  the screen); charge curves/labels use cold colors (greens), discharge ones warm colors
+  (orange/red); V_B (azure, as in BMS Monitor) and SOC (purple) keep one color
 - **Current and power display**: the current and power readouts show the instantaneous value
   followed by its 30-second running average, e.g. `i -0.357 (-0.321) A` and
   `Pwr -1.35 (-1.25) W`. The averages restart at every charge/discharge direction change and
@@ -59,7 +62,7 @@ Enable "Install from unknown sources" in Android settings before installing.
   read as a smaller number than x.9)
 
 ## Version
-Current release: v14.8
+Current release: v15.2
 
 ## License
 MIT License
